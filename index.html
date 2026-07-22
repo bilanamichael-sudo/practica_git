@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zapatería</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="contenedor">
+        <h1>Zapatería</h1>
+
+        <label>Modelo:</label>
+        <input type="text" id="modelo" placeholder="Ej. Nike Air">
+
+        <label>Precio:</label>
+        <input type="number" id="precio" placeholder="0">
+
+        <label>Cantidad:</label>
+        <input type="number" id="cantidad" placeholder="0">
+
+        <button onclick="calcular()">Calcular Total</button>
+
+        <h2 id="resultado"></h2>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
